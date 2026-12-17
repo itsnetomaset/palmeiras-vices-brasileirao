@@ -1,0 +1,10 @@
+Time,Viagem,Jogos,Pts_por_jogo,xPts_por_jogo,Pts_menos_xPts,IC95_inf,IC95_sup
+Palmeiras,até 300 km,68,2.16,1.95,0.21,-0.04,0.46
+Palmeiras,300 a 1.500 km,122,1.82,1.71,0.11,-0.11,0.33
+Palmeiras,mais de 1.500 km,38,1.89,1.72,0.17,-0.22,0.55
+Flamengo,até 300 km,57,2.11,2.01,0.1,-0.22,0.4
+Flamengo,300 a 1.500 km,121,1.76,1.8,-0.04,-0.25,0.17
+Flamengo,mais de 1.500 km,50,1.94,1.92,0.02,-0.36,0.36
+Ambos,até 300 km,125,2.14,1.98,0.16,-0.04,0.35
+Ambos,300 a 1.500 km,243,1.79,1.75,0.04,-0.12,0.19
+Ambos,mais de 1.500 km,88,1.92,1.84,0.09,-0.18,0.34

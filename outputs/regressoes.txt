@@ -1,0 +1,59 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                    Pts   R-squared:                       0.138
+Model:                            OLS   Adj. R-squared:                  0.127
+Method:                 Least Squares   F-statistic:                     14.29
+Date:                Thu, 17 Dec 2026   Prob (F-statistic):           6.31e-15
+Time:                        12:18:30   Log-Likelihood:                -720.77
+No. Observations:                 456   AIC:                             1456.
+Df Residuals:                     449   BIC:                             1484.
+Df Model:                           6                                         
+Covariance Type:                  HC1                                         
+========================================================================================
+                           coef    std err          z      P>|z|      [0.025      0.975]
+----------------------------------------------------------------------------------------
+Intercept                3.4076      0.280     12.161      0.000       2.858       3.957
+C(Time)[T.Palmeiras]     0.0386      0.112      0.345      0.730      -0.181       0.258
+Curto                   -0.0044      0.114     -0.038      0.969      -0.228       0.220
+Km1000                  -0.0075      0.048     -0.158      0.874      -0.101       0.086
+Jogos14d                -0.0399      0.054     -0.741      0.459      -0.145       0.066
+Casa                     0.4575      0.112      4.083      0.000       0.238       0.677
+ForcaAdv                -1.2087      0.151     -7.995      0.000      -1.505      -0.912
+==============================================================================
+Omnibus:                      242.011   Durbin-Watson:                   1.908
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               35.145
+Skew:                          -0.345   Prob(JB):                     2.34e-08
+Kurtosis:                       1.828   Cond. No.                         22.6
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC1)
+
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                Residuo   R-squared:                       0.004
+Model:                            OLS   Adj. R-squared:                 -0.005
+Method:                 Least Squares   F-statistic:                    0.4944
+Date:                Thu, 17 Dec 2026   Prob (F-statistic):              0.740
+Time:                        12:18:30   Log-Likelihood:                -729.70
+No. Observations:                 456   AIC:                             1469.
+Df Residuals:                     451   BIC:                             1490.
+Df Model:                           4                                         
+Covariance Type:                  HC1                                         
+========================================================================================
+                           coef    std err          z      P>|z|      [0.025      0.975]
+----------------------------------------------------------------------------------------
+Intercept                0.0863      0.194      0.444      0.657      -0.295       0.467
+C(Time)[T.Palmeiras]     0.1389      0.114      1.223      0.221      -0.084       0.362
+Curto                    0.0390      0.116      0.337      0.736      -0.188       0.265
+Km1000                   0.0121      0.051      0.239      0.811      -0.087       0.111
+Jogos14d                -0.0347      0.055     -0.632      0.527      -0.142       0.073
+==============================================================================
+Omnibus:                      368.525   Durbin-Watson:                   1.918
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               39.806
+Skew:                          -0.379   Prob(JB):                     2.27e-09
+Kurtosis:                       1.767   Cond. No.                         13.0
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC1)

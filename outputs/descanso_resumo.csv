@@ -1,0 +1,10 @@
+Time,Faixa,Jogos,Pts_por_jogo,xPts_por_jogo,Pts_menos_xPts,IC95_inf,IC95_sup
+Palmeiras,até 3 dias,100,1.98,1.79,0.19,-0.05,0.42
+Palmeiras,4 dias,71,1.86,1.75,0.11,-0.16,0.36
+Palmeiras,5+ dias,57,1.95,1.82,0.13,-0.17,0.42
+Flamengo,até 3 dias,115,1.8,1.81,-0.01,-0.23,0.21
+Flamengo,4 dias,70,1.91,1.92,-0.01,-0.29,0.26
+Flamengo,5+ dias,43,2.07,1.99,0.08,-0.29,0.43
+Ambos,até 3 dias,215,1.88,1.8,0.08,-0.08,0.25
+Ambos,4 dias,141,1.89,1.84,0.05,-0.15,0.24
+Ambos,5+ dias,100,2.0,1.89,0.11,-0.13,0.34
