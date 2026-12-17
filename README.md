@@ -19,7 +19,7 @@ Em abril de 2026, depois de uma sequência Salvador, Colômbia e Itaquera, Abel 
 
 ### Resultados
 
-1. **Quase não existe jogo com menos de 3 dias de intervalo no Brasil.** Fora o Paulista de 2021 (pandemia), o intervalo mínimo é de 3 dias, e ele é a regra: 186 dos 435 jogos do Palmeiras e 206 dos 443 do Flamengo tiveram exatamente 3 dias desde a partida anterior. A pergunta real é se "3 dias" custa pontos em relação a "4 ou mais".
+1. **Quase não existe jogo com menos de 3 dias de intervalo no Brasil.** Fora o Paulista de 2021 (pandemia), o intervalo mínimo é de 3 dias, e ele é o mais comum: 186 dos 435 jogos do Palmeiras e 206 dos 443 do Flamengo tiveram exatamente 3 dias desde a partida anterior. A pergunta real é se "3 dias" custa pontos em relação a "4 ou mais".
 2. **Nos resultados, não custa.** No Brasileirão, com até 3 dias de descanso o Palmeiras fez 1,98 ponto por jogo (esperado pelas odds: 1,79); com 4 ou mais, 1,90 (esperado: 1,78). Na regressão com controles, o efeito de jogar com até 3 dias é praticamente zero: −0,004 ponto por jogo, IC 95% de −0,23 a +0,22.
 3. **Viagem e acúmulo de jogos também não aparecem.** Km desde o jogo anterior (−0,007 ponto por 1.000 km) e jogos nos 14 dias anteriores (−0,04 por jogo) não têm efeito distinguível de zero.
 4. **O que dá para afirmar, e o que não dá.** Com 456 jogos, um custo de cerca de 0,33 ponto por jogo (13 pontos em um Brasileirão inteiro) seria detectado. Efeitos menores que isso não podem ser descartados. E resultado não é tudo: o custo do calendário pode aparecer em lesões, em minutos dos titulares ou no rodízio, que esta base não mede. Uma leitura compatível com os dados é que o Palmeiras administra a carga a ponto de o placar não sentir, e o preço é pago em outro lugar.
